@@ -1,3 +1,4 @@
+[🇬🇧 English](README.md) | 🇷🇺 Русский
 # 📸 ImageFeed — Галерея фотографий
 
 **ImageFeed** — iOS-приложение для просмотра фотографий с использованием API Unsplash.
